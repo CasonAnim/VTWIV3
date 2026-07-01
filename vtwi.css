@@ -1,0 +1,45 @@
+header {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-size: 50px;
+    text-align: center;
+    font-family: "Roboto Condensed";
+}
+#test {
+    margin-top: 5px;
+    text-align: center;
+    margin-bottom: 5px;
+    position: relative;
+    size: 50%;
+    color: rgb(255, 255, 255);
+    font-size: 35px;
+    background-color: rgb(0, 0, 0);
+}
+
+.licker {
+    font-size: 50px;
+    text-align: center;
+}
+body{
+    background-image: url(Mindflawyer.png);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size:contain;
+    background-position: center;
+    background-color: rgb(74, 74, 74);
+    font-family: "Roboto Condensed";
+}
+#picDeco {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: grid;
+    place-items: center;
+}
+#info {
+    text-align: center;
+}
+
+p {
+    color: white;
+    font-size: 25px;
+}
